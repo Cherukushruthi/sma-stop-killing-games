@@ -1,0 +1,9 @@
+step,action,rows_affected,rows_remaining,reason
+collected,start,118791,118791,"12 videos, 9 channels, all comments downloaded"
+empty text,exclude from text models,13,118778,no content to analyse
+link-only,exclude from text models,27,118751,"no opinion in the text, only a link"
+mention-only,exclude from text models,81,118670,"no opinion in the text, only a mention"
+"duplicate text (20+ characters, later copies)",exclude from text models,834,117836,same text as an earlier comment; first copy kept
+"non-English (confidence 0.9 or more, 3+ letters)",exclude from text models,405,117431,text models are English; short comments are kept
+spam (same text 5+ times),flag only,395,117431,"copy-paste campaigns; flagged, can be left out of training"
+network and spread analysis,keep all rows,118791,118791,deleting duplicates would cut replies off from their parents

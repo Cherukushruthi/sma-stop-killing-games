@@ -1,0 +1,18 @@
+# data and anything derived from YouTube comments stays out
+*.csv
+!cleaning_log.csv
+!baseline_results_all.csv
+!signature_milestones.csv
+PRIVATE_*
+SMA_data/
+SMA_data_v2/
+*.zip
+# slides and documents are submitted through Moodle, not GitHub
+*.pptx
+*.docx
+# secrets and clutter
+.env
+*.key
+.DS_Store
+.ipynb_checkpoints/
+__pycache__/
