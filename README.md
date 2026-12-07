@@ -14,6 +14,8 @@ This repository holds code only. It contains no comment text, no user names, no 
 | `03_baselines.py` | Majority-class, VADER and TF-IDF + Logistic Regression baselines for sentiment and stance, with 95% bootstrap intervals |
 | `cleaning_log.csv` | Rows removed at each cleaning step (counts only) |
 | `baseline_results_all.csv` | Baseline results on the 200 gold test comments (numbers only) |
+| `DATA_CARD.pdf` | Data card with ethics statement (what the data is, how it was collected, cleaned and labelled, privacy) |
+| `requirements.txt` | Package versions used for the results |
 
 ## Data is not shared
 
@@ -21,7 +23,7 @@ The comments are not included, because of the YouTube API terms (30-day rule) an
 
 ## How to reproduce
 
-1. Install the packages: `pip install pandas numpy scikit-learn vaderSentiment httpx requests lingua-language-detector emoji`
+1. Install the packages: `pip install -r requirements.txt`
 2. Get a YouTube Data API key and enter it when the collection notebook asks for it (it is read with `getpass`, never stored).
 3. Replace the `VIDEO_ID_xx` placeholders with the video IDs and run `01_collect_youtube.ipynb`, then `02_clean.ipynb`.
 4. Run `python3 03_baselines.py <folder>` in the folder that holds `posts_all.csv`, `gold_final.csv` and `silver_labels.csv`.
@@ -38,4 +40,4 @@ The comments are not included, because of the YouTube API terms (30-day rule) an
 
 ## Team
 
-Shruthi Cheruku, Shashank, Pavithra, Kalai, Anirudh
+Shruthi, Anirudh, Kalaivani, Shashank, Pavithra
