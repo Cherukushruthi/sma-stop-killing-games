@@ -1,6 +1,6 @@
 task,model,n_test,macro_f1,f1_low,f1_high,kappa,kappa_low,kappa_high,accuracy
+sentiment,Majority class (negative),200,0.241,,,0.0,,,0.565
+stance,Majority class (support),200,0.231,,,0.0,,,0.53
 sentiment,VADER,200,0.531,0.452,0.602,0.327,0.231,0.423,0.545
 sentiment,TF-IDF + LR (silver labels),200,0.595,0.514,0.664,0.369,0.252,0.477,0.625
 stance,TF-IDF + LR (silver labels),200,0.589,0.498,0.667,0.378,0.26,0.483,0.64
-sentiment,Majority class (negative),200,0.241,,,0.0,,,0.565
-stance,Majority class (support),200,0.231,,,0.0,,,0.53
