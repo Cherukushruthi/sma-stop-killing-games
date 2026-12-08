@@ -16,6 +16,7 @@ This repository holds code only. It contains no comment text, no user names, no 
 | `baseline_results_all.csv` | Baseline results on the 200 gold test comments (numbers only) |
 | `DATA_CARD.pdf` | Data card with ethics statement (what the data is, how it was collected, cleaned and labelled, privacy) |
 | `requirements.txt` | Package versions used for the results |
+| `ICONIC_Presentation_.pptx` | Final project slides (channels appear only as codes C01 to C09) |
 
 ## Data is not shared
 
