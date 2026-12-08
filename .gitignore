@@ -16,3 +16,5 @@ SMA_data_v2/
 .DS_Store
 .ipynb_checkpoints/
 __pycache__/
+# exception: the final slides may go online (checked for names)
+!ICONIC_Presentation_.pptx
