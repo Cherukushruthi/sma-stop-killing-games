@@ -1,8 +1,8 @@
 # Stop Killing Games: YouTube comment analysis
 
-Social Media Analytics group project. We collected YouTube comments about the "Stop Killing Games" initiative and analysed sentiment and stance with classical baselines.
+Social Media Analytics group project. We collected YouTube comments about the "Stop Killing Games" initiative, analysed sentiment and stance with classical baselines, transformers and an LLM, studied the reply network, and drew it in Gephi.
 
-This repository holds code only. It contains no comment text, no user names, no channel names and no API keys.
+This repository holds code and text-free outputs only (scores, logs, network figures, the report and slides). It contains no comment text, no user names, no channel names and no API keys.
 
 ## Files
 
@@ -12,11 +12,22 @@ This repository holds code only. It contains no comment text, no user names, no 
 | `02_clean.ipynb` | First cleaning steps (duplicates, language detection) |
 | `fix_dataset.py` | Dataset repair script (channel handles are replaced by placeholders) |
 | `03_baselines.py` | Majority-class, VADER and TF-IDF + Logistic Regression baselines for sentiment and stance, with 95% bootstrap intervals |
+| `Transformer/code/03_llm_validation.ipynb` | Runs the LLM on the gold comments and checks it against the human labels (Cohen's κ, rule κ ≥ 0.41) |
+| `Transformer/code/04_transformers.ipynb` | Ready-made RoBERTa, and RoBERTa fine-tuned on the LLM silver labels, for sentiment and stance; labels all 117,431 comments |
+| `Transformer/code/05_emotion.ipynb` | Emotion model (DistilRoBERTa, seven emotions); not validated against humans |
+| `Transformer/code/run_llm.py` | Calls the LLM in batches (temperature 0) |
+| `Transformer/code/prompt_v2.txt` | Final labelling prompt, tuned on the 100 dev comments only |
+| `Transformer/code/make_silver.py` | Labels about 3,000 comments with the LLM (silver labels for training) |
+| `Transformer/code/score.py`, `bootstrap_ci.py`, `ci_table.py` | Macro-F1, Cohen's κ and 95% bootstrap intervals (2,000 resamples, seed 42) |
+| `Transformer/data_no_text/llm_run_log.jsonl` | Model, prompt and batch log of every LLM run (IDs only, no text) |
 | `cleaning_log.csv` | Rows removed at each cleaning step (counts only) |
 | `baseline_results_all.csv` | Baseline results on the 200 gold test comments (numbers only) |
 | `DATA_CARD.pdf` | Data card with ethics statement (what the data is, how it was collected, cleaned and labelled, privacy) |
 | `requirements.txt` | Package versions used for the results |
 | `ICONIC_Presentation_.pptx` | Final project slides (channels appear only as codes C01 to C09) |
+| `Gephi/*.gephi` | Gephi 0.11.4 projects: full reply network and core view (ForceAtlas 2, coloured by Louvain community, sized by PageRank) |
+| `Gephi/*.svg`, `Gephi/*.png` | Exported network figures and Gephi screenshots |
+| `Stop_Killing_Games_Project_Report_Team_ICONIC.pdf` | Final project report |
 
 ## Data is not shared
 
@@ -28,6 +39,8 @@ The comments are not included, because of the YouTube API terms (30-day rule) an
 2. Get a YouTube Data API key and enter it when the collection notebook asks for it (it is read with `getpass`, never stored).
 3. Replace the `VIDEO_ID_xx` placeholders with the video IDs and run `01_collect_youtube.ipynb`, then `02_clean.ipynb`.
 4. Run `python3 03_baselines.py <folder>` in the folder that holds `posts_all.csv`, `gold_final.csv` and `silver_labels.csv`.
+5. Transformers and LLM: set the API key as an environment variable (`export ANTHROPIC_API_KEY=...`; it is never written in the code), place `posts_text.csv` and `gold_final.csv` next to the notebooks, and run `Transformer/code/03_llm_validation.ipynb`, then `04_transformers.ipynb` and `05_emotion.ipynb` (a GPU is recommended for fine-tuning).
+6. Gephi: open the `.gephi` files in `Gephi/` with Gephi 0.11.4. The layout positions are saved in the files, because ForceAtlas 2 has no seed.
 
 ## Results (200 gold test comments, macro-F1 with 95% bootstrap interval)
 
@@ -36,8 +49,15 @@ The comments are not included, because of the YouTube API terms (30-day rule) an
 | Sentiment | Majority class | 0.241 | n/a |
 | Sentiment | VADER | 0.531 | 0.452 to 0.602 |
 | Sentiment | TF-IDF + LR | 0.595 | 0.514 to 0.664 |
+| Sentiment | Ready-made RoBERTa | 0.779 | 0.712 to 0.839 |
+| Sentiment | Fine-tuned RoBERTa | 0.819 | 0.758 to 0.871 |
+| Sentiment | LLM (Claude) | 0.862 | 0.803 to 0.911 |
 | Stance | Majority class | 0.231 | n/a |
 | Stance | TF-IDF + LR | 0.589 | 0.498 to 0.667 |
+| Stance | Fine-tuned RoBERTa | 0.651 | 0.562 to 0.723 |
+| Stance | LLM (Claude) | 0.885 | 0.822 to 0.939 |
+
+LLM agreement with the human gold labels: Cohen's κ 0.79 (sentiment) and 0.83 (stance).
 
 ## Team
 
