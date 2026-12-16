@@ -1,0 +1,28 @@
+task,model,gold,predicted,count
+sentiment,VADER,negative,negative,57
+sentiment,VADER,negative,neutral,13
+sentiment,VADER,negative,positive,43
+sentiment,VADER,neutral,negative,7
+sentiment,VADER,neutral,neutral,25
+sentiment,VADER,neutral,positive,20
+sentiment,VADER,positive,negative,3
+sentiment,VADER,positive,neutral,5
+sentiment,VADER,positive,positive,27
+sentiment,TF-IDF + LR,negative,negative,78
+sentiment,TF-IDF + LR,negative,neutral,30
+sentiment,TF-IDF + LR,negative,positive,5
+sentiment,TF-IDF + LR,neutral,negative,18
+sentiment,TF-IDF + LR,neutral,neutral,26
+sentiment,TF-IDF + LR,neutral,positive,8
+sentiment,TF-IDF + LR,positive,negative,9
+sentiment,TF-IDF + LR,positive,neutral,5
+sentiment,TF-IDF + LR,positive,positive,21
+stance,TF-IDF + LR,support,support,69
+stance,TF-IDF + LR,support,none,26
+stance,TF-IDF + LR,support,against,11
+stance,TF-IDF + LR,none,support,24
+stance,TF-IDF + LR,none,none,50
+stance,TF-IDF + LR,none,against,3
+stance,TF-IDF + LR,against,support,4
+stance,TF-IDF + LR,against,none,4
+stance,TF-IDF + LR,against,against,9

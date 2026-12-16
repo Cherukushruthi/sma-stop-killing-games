@@ -1,0 +1,10 @@
+task,model,class,precision,recall,f1,support
+sentiment,VADER,negative,0.851,0.504,0.633,113
+sentiment,VADER,neutral,0.581,0.481,0.526,52
+sentiment,VADER,positive,0.3,0.771,0.432,35
+sentiment,TF-IDF + LR,negative,0.743,0.69,0.716,113
+sentiment,TF-IDF + LR,neutral,0.426,0.5,0.46,52
+sentiment,TF-IDF + LR,positive,0.618,0.6,0.609,35
+stance,TF-IDF + LR,support,0.711,0.651,0.68,106
+stance,TF-IDF + LR,none,0.625,0.649,0.637,77
+stance,TF-IDF + LR,against,0.391,0.529,0.45,17

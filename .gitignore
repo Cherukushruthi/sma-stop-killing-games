@@ -18,3 +18,5 @@ SMA_data_v2/
 __pycache__/
 # exception: the final slides may go online (checked for names)
 !ICONIC_Presentation_.pptx
+# exception: numbers-only results tables (no IDs, no text)
+!results/*.csv
