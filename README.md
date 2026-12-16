@@ -63,3 +63,40 @@ LLM agreement with the human gold labels: Cohen's κ 0.79 (sentiment) and 0.83 (
 
 Shruthi, Anirudh, Kalaivani, Shashank, Pavithra
 
+## Chapter 2: Cleaning and classical baselines (M2)
+
+### Where the code is
+
+| Step | Code | Output |
+|---|---|---|
+| Links replaced by `[LINK]` | `01_collect_youtube.ipynb`, cells 52–53 | text column |
+| Flags instead of deletion (empty, link-only, mention-only, duplicates) | cell 55 | `is_*` columns in `posts_all.csv` |
+| Language filter (lingua, confidence ≥ 0.9, at least 3 letters, short comments kept) | cell 58 | `lang`, `lang_conf`, `is_non_english` |
+| Two text versions | cell 62 | `text_classical` (lower case, masks, emojis as words, stop words removed, negations kept), `text_transformer` (almost raw) |
+| Features | cells 63–64 | `n_emoji`, `n_caps`, `n_exclam`, `has_negation`, `has_url`, `has_mention` |
+| Cleaning log with reasons | cell 65 | `cleaning_log.csv` |
+| Gold sample (at most 3 comments per thread) | cell 66 | `gold_to_label.csv` (not shared) |
+| Majority class, VADER, TF-IDF + LR (sentiment and stance), 95% bootstrap intervals | `03_baselines.py` | `baseline_results_all.csv` |
+| Confusion matrices and per-class F1 | `03b_confusion.py` | `results/confusion_matrices.csv`, `results/per_class_f1.csv` |
+| Error types | - | `docs/error_analysis.md` |
+
+Cells 45–48 and 56–57 are earlier versions of the language filter and the gold sample. They were replaced by cells 58 and 66 and are not used by the final models.
+
+### How to run
+
+1. Run `01_collect_youtube.ipynb` up to cell 66, skipping cells 45–48 and 56–57. This produces `posts_all.csv`.
+2. The gold labels (`gold_final.csv`) come from two human annotators, and the silver labels (`silver_labels.csv`) from Chapter 3 (`Transformer/code/make_silver.py`). Neither is shared.
+3. `python3 03_baselines.py <data folder>`
+4. `python3 03b_confusion.py <data folder> results`
+
+The baselines are scored once on the 200 gold test comments. TF-IDF + LR is trained on the silver labels, with C chosen by 5-fold cross-validation grouped by thread.
+
+### Key findings
+
+- VADER is too positive: it labels 43 of the 113 negative test comments as positive (negative recall 0.504).
+- TF-IDF + LR is weakest on neutral sentiment (F1 0.460) and on "against" stance (F1 0.450, only 17 test comments).
+- VADER and TF-IDF are not clearly different on sentiment (95% interval of the macro-F1 difference: -0.03 to 0.15).
+
+### Chapter owner
+
+Anirudh (M2: cleaning and classical sentiment).
