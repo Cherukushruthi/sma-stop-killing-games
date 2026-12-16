@@ -1,0 +1,1 @@
+Reply network of 22,664 YouTube commenters (giant component, 91% of users): node size = PageRank, colour = 5 largest Louvain communities (γ = 1, Q = 0.83), grey = smaller ones; DrL layout, seed 42.

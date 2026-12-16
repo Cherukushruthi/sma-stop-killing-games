@@ -1,0 +1,72 @@
+{
+  "network": {
+    "nodes": 24856,
+    "edges": 37764,
+    "density": 6.112698582580383e-05,
+    "components (weak)": 878,
+    "giant component nodes": 22664,
+    "giant component share": 0.9118120373350499,
+    "strong components": 20425,
+    "avg clustering (undirected)": 0.049408097049905675,
+    "transitivity (global clustering)": 0.005069423977920944,
+    "reciprocity": 0.1894926384916852,
+    "avg path length (giant, undirected)": 5.887912065798605,
+    "diameter (giant, undirected)": 19,
+    "largest strong component nodes": 3251,
+    "avg path length (largest SCC, directed)": 8.177464164872347
+  },
+  "modularity": [
+    {
+      "resolution": 0.5,
+      "communities": 910,
+      "Q (\u03b3=1)": 0.8177435916791203,
+      "Q_\u03b3": 0.8639014217837457,
+      "largest": 3401,
+      "top-10 share of users": 0.7754666881235919,
+      "singleton-ish (\u22642 users)": 666
+    },
+    {
+      "resolution": 1.0,
+      "communities": 932,
+      "Q (\u03b3=1)": 0.8308012667864494,
+      "Q_\u03b3": 0.8308012667864494,
+      "largest": 1987,
+      "top-10 share of users": 0.46338912133891214,
+      "singleton-ish (\u22642 users)": 666
+    },
+    {
+      "resolution": 1.5,
+      "communities": 952,
+      "Q (\u03b3=1)": 0.8266230743832872,
+      "Q_\u03b3": 0.8159896118010831,
+      "largest": 1081,
+      "top-10 share of users": 0.3010138397167686,
+      "singleton-ish (\u22642 users)": 666
+    }
+  ],
+  "rank_gap_user": {
+    "user": "u46487",
+    "measures": [
+      "betweenness",
+      "pagerank"
+    ],
+    "ranks": [
+      1972,
+      1
+    ]
+  },
+  "communities": {
+    "0": "EU law, child protection & surveillance",
+    "1": "Early campaign debate & comment drama",
+    "2": "Reactions to the streamer dispute",
+    "3": "Personal credibility dispute",
+    "4": "Petition push: sign & end-of-life plans",
+    "5": "Is piracy stealing? (IP ethics)",
+    "6": "Developers, publishers & the law\u2019s cost",
+    "7": "Player rights vs company obligations",
+    "8": "UK online-safety law (many short replies)",
+    "9": "\u201cBuying isn\u2019t owning\u201d & UK politics",
+    "10": "Cheering the campaign (P1)"
+  },
+  "caption": "Reply network of 22,664 YouTube commenters (giant component, 91% of users): node size = PageRank, colour = 5 largest Louvain communities (\u03b3 = 1, Q = 0.83), grey = smaller ones; DrL layout, seed 42."
+}
