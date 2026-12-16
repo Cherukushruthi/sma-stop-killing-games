@@ -1,0 +1,4 @@
+thread_id,shape,size,users,depth,max_breadth,half_life_h,structural_virality,phase,channel
+c09305,broadcast,642,544,9,563,17.46,2.47,P1,C03
+c108779,viral,865,450,12,424,29.24,4.41,P3,C07
+c64910,mixed,877,551,9,561,6.23,3.57,P0,C02

@@ -1,0 +1,24 @@
+,value
+comments,118791
+users,74873
+threads,72832
+share_threads_no_reply,0.8859018014059754
+cascades_ge3,4101
+inferred_link_share,0.4188982035928144
+median_size,4.0
+median_depth,2.0
+max_depth,27
+share_broadcast,0.8297976103389417
+share_viral,0.03462570104852475
+peak_day,2025-06-24
+peak_comments,11452
+p1_comments_on_older_videos,2466
+stayed_in_seed_community,0.7838669308582751
+cascades_3plus_communities,0.7235188509874326
+giant_users,22664
+giant_links,32859
+best_strategy_by_p,"{0.05: 'degree', 0.1: 'degree', 0.2: 'degree', 0.3: 'pagerank'}"
+largest_gap_over_random_at_p,0.1
+lt_tipping_point_hub,"(0.2, 0.3)"
+lt_tipping_point_peripheral,"(0.1, 0.2)"
+lt_peripheral_sets_global_at_0.1,0.9
