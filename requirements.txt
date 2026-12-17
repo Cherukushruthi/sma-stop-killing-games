@@ -6,3 +6,13 @@ httpx==0.28.1
 requests==2.34.2
 lingua-language-detector==2.2.0
 emoji==2.16.0
+# Chapter 3 – transformers and LLM (Kalaivani)
+transformers
+torch
+anthropic
+tqdm
+# Chapters 4–5 – network and diffusion (Shashank, Pavithra)
+networkx==3.7
+matplotlib==3.10.0
+ndlib==6.0.1
+jupyter
