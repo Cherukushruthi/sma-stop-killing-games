@@ -28,7 +28,6 @@ This repository holds code and text-free outputs only (scores, logs, network fig
 | `Gephi/*.gephi` | Gephi 0.11.4 projects: full reply network and core view (ForceAtlas 2, coloured by Louvain community, sized by PageRank) |
 | `Gephi/*.svg`, `Gephi/*.png` | Exported network figures and Gephi screenshots |
 | `Stop_Killing_Games_Project_Report_Team_ICONIC.pdf` | Final project report|
-|Diffusion and storyline 
 | `spread_and_storyline.ipynb` | Rescue timeline (comments per day vs signature milestones), reply cascades (size, depth, half-life, broadcast vs viral), Independent Cascade and Linear Threshold simulations with four seed strategies (1,000 runs per setting, seed 42, checked against NDlib), and the storyline |
 | `data/signature_milestones.csv` | Signature milestones from news reports and EU pages (dates between snapshots are approximate) |
 | `out/cascades.csv`, `cascades_by_phase.csv`, `cascades_by_channel.csv`, `top10_cascades.csv`, `three_example_cascades.csv`, `bridge_cascades.csv`, `cascade_community_crossing.csv` | Cascade measures for 4,101 reply threads (codes only, no text) |
