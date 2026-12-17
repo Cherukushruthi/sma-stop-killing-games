@@ -16,7 +16,7 @@ This repository holds code and text-free outputs only (scores, logs, network fig
 | `Transformer/code/04_transformers.ipynb` | Ready-made RoBERTa, and RoBERTa fine-tuned on the LLM silver labels, for sentiment and stance; labels all 117,431 comments |
 | `Transformer/code/05_emotion.ipynb` | Emotion model (DistilRoBERTa, seven emotions); not validated against humans |
 | `Transformer/code/run_llm.py` | Calls the LLM in batches (temperature 0) |
-| `Transformer/code/prompt_v2.txt` | Final labelling prompt, tuned on the 100 dev comments only |
+| `Transformer/code/prompt_v2.txt` | Final labelling prompt, tuned on the 100 dev comments only (names of public figures replaced by roles after the runs) |
 | `Transformer/code/make_silver.py` | Labels about 3,000 comments with the LLM (silver labels for training) |
 | `Transformer/code/score.py`, `bootstrap_ci.py`, `ci_table.py` | Macro-F1, Cohen's κ and 95% bootstrap intervals (2,000 resamples, seed 42) |
 | `Transformer/data_no_text/llm_run_log.jsonl` | Model, prompt and batch log of every LLM run (IDs only, no text) |

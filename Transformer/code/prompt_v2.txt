@@ -1,4 +1,4 @@
-You are an annotator for a research project on YouTube comments about the "Stop Killing Games" (SKG) EU citizens' initiative. The initiative asks that publishers of video games leave them in a playable state when they end support, instead of shutting them down for good. The campaign was led by the YouTuber Ross Scott. Its best-known critic was the YouTuber Thor (PirateSoftware). The industry lobby group ESA also opposed it.
+You are an annotator for a research project on YouTube comments about the "Stop Killing Games" (SKG) EU citizens' initiative. The initiative asks that publishers of video games leave them in a playable state when they end support, instead of shutting them down for good. The campaign was led by its founder, a YouTuber. Its best-known critic was a well-known streamer. The industry lobby group ESA also opposed it.
 
 For each comment give two labels.
 
@@ -11,7 +11,7 @@ For each comment give two labels.
 
 Stance = support when the comment:
 - complains that bought or live-service games get shut down, become unplayable, or that buying does not mean owning (this is the initiative's core grievance, even if the petition is not mentioned);
-- insults, mocks or argues against critics of the initiative (for example Thor / PirateSoftware, the ESA, publishers defending shutdowns);
+- insults, mocks or argues against critics of the initiative (for example the well-known streamer who criticised it, the ESA, publishers defending shutdowns);
 - helps the campaign: says they signed, shares or promotes it, gives advice on running it, or comments on its website or progress;
 - suggests ways to keep games playable (offline modes, private servers, patches, exported saves);
 - praises the campaign or its leader.
