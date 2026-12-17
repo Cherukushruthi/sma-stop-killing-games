@@ -67,18 +67,6 @@ The comments are not included, because of the YouTube API terms (30-day rule) an
 
 LLM agreement with the human gold labels: Cohen's κ 0.79 (sentiment) and 0.83 (stance).
 
-## Chapter 4 – Network analysis (Shashank, slides 6a–6b)
-
-| File | What it does |
-|---|---|
-| `Shashank_Network_FINAL/reply_network_analysis.ipynb` | Builds the directed reply network (24,856 users, 37,764 links); in-degree, PageRank and betweenness with a spam and heavy-poster robustness check; Louvain communities at three resolutions (seed 42); channel network (Jaccard); homophily test on 44,448 reply pairs (1,000 shuffles) |
-| `Shashank_Network_FINAL/results/08_reply_network.gexf` | Network for Gephi (user codes only, no text) |
-| `Shashank_Network_FINAL/results/reply_network.gephi`, `Shashank_Network_FINAL/gephi_script/GephiFigure.java` (see `gephi_script/README.md`) | Gephi Toolkit project and figure script |
-| `Shashank_Network_FINAL/results/*.png`, `*.svg` | Figures: channel network, phase growth, reply network, community panels |
-| `Shashank_Network_FINAL/results/summary.json`, `01_design_choices.md`, `08_caption.txt` | Key numbers, design choices and figure caption |
-| `Shashank_Network_FINAL/Shashank_Network_Analysis_Report.pdf` | Network analysis write-up |
-
-Key results: 932 communities, modularity Q = 0.83; replies keep the stance of the comment they answer 2.0× more often than chance for "against" and 1.3× for "support" (stance from fine-tuned RoBERTa).
 ## Team
 
 Shruthi, Anirudh, Kalaivani, Shashank, Pavithra
@@ -120,3 +108,16 @@ The baselines are scored once on the 200 gold test comments. TF-IDF + LR is trai
 ### Chapter owner
 
 Anirudh (M2: cleaning and classical sentiment).
+
+## Chapter 4 – Network analysis (Shashank, slides 6a–6b)
+
+| File | What it does |
+|---|---|
+| `Shashank_Network_FINAL/reply_network_analysis.ipynb` | Builds the directed reply network (24,856 users, 37,764 links); in-degree, PageRank and betweenness with a spam and heavy-poster robustness check; Louvain communities at three resolutions (seed 42); channel network (Jaccard); homophily test on 44,448 reply pairs (1,000 shuffles) |
+| `Shashank_Network_FINAL/results/08_reply_network.gexf` | Network for Gephi (user codes only, no text) |
+| `Shashank_Network_FINAL/results/reply_network.gephi`, `Shashank_Network_FINAL/gephi_script/GephiFigure.java` (see `gephi_script/README.md`) | Gephi Toolkit project and figure script |
+| `Shashank_Network_FINAL/results/*.png`, `*.svg` | Figures: channel network, phase growth, reply network, community panels |
+| `Shashank_Network_FINAL/results/summary.json`, `01_design_choices.md`, `08_caption.txt` | Key numbers, design choices and figure caption |
+| `Shashank_Network_FINAL/Shashank_Network_Analysis_Report.pdf` | Network analysis write-up |
+
+Key results: 932 communities, modularity Q = 0.83; replies keep the stance of the comment they answer 2.0× more often than chance for "against" and 1.3× for "support" (stance from fine-tuned RoBERTa).
